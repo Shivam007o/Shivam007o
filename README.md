@@ -1,11 +1,3 @@
-(links, role, skills, location)
-
-  Design notes: layout/typing header/badge rows follow the style of
-  jadonharsh109 (cleanest), stats + snake + quote + trophies from
-  kartikthakur7107 and rohxn-rai, YAML "about" card from arius2.
-  Accent colour used everywhere: 8B5CF6 (purple). Find/replace to change it.
--->
-
 <div align="center">
 
 <h1>Shivam Thakur</h1>
