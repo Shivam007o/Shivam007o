@@ -73,25 +73,11 @@ I create videos, designs and web projects, bringing ideas to life through editin
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Shivam007o&hide_border=true&custom_title=Daily%20contributions&bg_color=0D1117&title_color=8B5CF6&color=8B949E&line=8B5CF6&point=C9D1D9&area=true&area_color=8B5CF6" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Shivam007o&hide_border=true&custom_title=Daily%20contributions&bg_color=FFFFFF&title_color=7C3AED&color=57606A&line=7C3AED&point=24292F&area=true&area_color=7C3AED" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shivam007o&hide_border=true&custom_title=Daily%20contributions&bg_color=0D1117&title_color=8B5CF6&color=8B949E&line=8B5CF6&point=C9D1D9&area=true&area_color=8B5CF6" alt="Daily contribution graph" />
-  </picture>
-</p>
-
-<!--
-  SNAKE ANIMATION (optional, needs a GitHub Action in the profile repo).
-  Add .github/workflows/snake.yml using Platane/snk (see profile-readme/SETUP.md),
-  run it once, then uncomment the block below.
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shivam007o/Shivam007o/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shivam007o/Shivam007o/output/snake-light.svg" />
     <img src="https://raw.githubusercontent.com/Shivam007o/Shivam007o/output/snake-dark.svg" alt="Contribution snake" />
   </picture>
 </p>
--->
 
 <div align="center">
 
